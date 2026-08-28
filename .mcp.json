@@ -5,7 +5,7 @@
       "url": "https://mcp.elier.ai/mcp",
       "note": "Bob \u2014 the Atelier MCP server: list, inspect, edit, publish, and refresh organization-scoped Atelier sites. Clerk OAuth on connect."
     },
-    "kanban": {
+    "Kanban": {
       "type": "http",
       "url": "https://build.elier.ai/mcp",
       "note": "Hermes Kanban board CRUD (board slug: build). Clerk OAuth, single-owner gated. Moves to https://kanban.elier.ai/mcp once that DNS record exists."
