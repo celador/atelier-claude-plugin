@@ -15,12 +15,10 @@ contain Clerk, Supabase, or site secrets.
 
 ## Install (Claude Code)
 
-Add the Atelier plugin marketplace (from a GitHub repo or a local path):
+Add the Atelier plugin marketplace:
 
 ```bash
 claude plugin marketplace add celador/atelier-claude-plugin
-# or locally:
-claude plugin marketplace add /path/to/atelier-claude-plugin
 ```
 
 Install the Atelier plugin:
