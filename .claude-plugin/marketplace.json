@@ -1,0 +1,26 @@
+{
+  "name": "atelier",
+  "description": "Atelier plugins: edit organization-scoped Atelier sites and drive the Hermes Kanban board over MCP.",
+  "owner": {
+    "name": "John Aaron Nelson"
+  },
+  "plugins": [
+    {
+      "name": "atelier",
+      "source": "./",
+      "description": "Edit Atelier sites and drive the Hermes Kanban board over MCP.",
+      "version": "1.1.0",
+      "author": {
+        "name": "John Aaron Nelson"
+      },
+      "category": "Developer Tools",
+      "keywords": [
+        "atelier",
+        "mcp",
+        "sites",
+        "cms",
+        "kanban"
+      ]
+    }
+  ]
+}

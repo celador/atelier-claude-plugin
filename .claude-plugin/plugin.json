@@ -1,0 +1,13 @@
+{
+  "name": "atelier",
+  "version": "1.1.0",
+  "description": "Atelier plugin: edit organization-scoped Atelier sites, and drive the Hermes Kanban board \u2014 both over MCP.",
+  "author": {
+    "name": "John Aaron Nelson"
+  },
+  "homepage": "https://mcp.elier.ai",
+  "repository": "https://github.com/celador/atelier-claude-plugin",
+  "license": "MIT",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
